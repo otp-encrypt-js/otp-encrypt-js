@@ -51,6 +51,6 @@
     "test": "test"
   },
   "dependencies": {
-    "run": "^2.1.14"
+    "run": "^3.0.0"
   }
 }
